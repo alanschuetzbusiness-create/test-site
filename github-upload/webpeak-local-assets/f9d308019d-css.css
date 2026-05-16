@@ -1,0 +1,239 @@
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 300;
+  src: url(/webpeak-local-assets/f9ba538567-7cHqv4kjgoGqM7E3p-ks51optz0rdg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/webpeak-local-assets/b3d2eda3bb-7cHpv4kjgoGqM7E_DMs8ynghnQ.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 500;
+  src: url(/webpeak-local-assets/44b231bd7c-7cHqv4kjgoGqM7E3_-gs51optz0rdg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 600;
+  src: url(/webpeak-local-assets/6ed82e3720-7cHqv4kjgoGqM7E30-8s51optz0rdg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 700;
+  src: url(/webpeak-local-assets/5129b3c5ca-7cHqv4kjgoGqM7E3t-4s51optz0rdg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 300;
+  src: url(/webpeak-local-assets/b85a0f0e55-H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFk9Tc7Nq6C-r0YrJdw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/webpeak-local-assets/3aa4011ceb-H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTc7Nq6C-r0YrJdw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  src: url(/webpeak-local-assets/c788024b43-H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFiNTc7Nq6C-r0YrJdw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  src: url(/webpeak-local-assets/9e6e56f4d4-H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFs9Uc7Nq6C-r0YrJdw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 700;
+  src: url(/webpeak-local-assets/976fd1da11-H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFvZUc7Nq6C-r0YrJdw.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/884069c1db-pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npSTF-TfykykN2u7ZawY.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/845ddc30a2-pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npST3-TfykykN2u7ZawY.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/cfb11d7e31-pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npSQb_jfykykN2u7ZawY.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/c015e95ad6-pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npSQi_jfykykN2u7ZawY.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Material Icons';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/webpeak-local-assets/33646a7b83-flUhRq6tzZclQEJ-Vdg-IuiaDsNZIhQ8tQ.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/c2ff0f3f10-memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVAexYMUdjFnmg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/6a25b8b126-memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAexYMUdjFnmg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/2430813e39-memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWVAexYMUdjFnmg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/a1614ff7fa-memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWVAexYMUdjFnmg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 800;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/fb89b85d98-memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWVAexYMUdjFnmg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/76a9a4fe8f-memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVcUwaEQXjM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/06b70057ee-memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVcUwaEQXjM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/d2355adc03-memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVcUwaEQXjM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/f81f4075e3-memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVcUwaEQXjM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: normal;
+  src: url(/webpeak-local-assets/3a982b3ad4-memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4gaVcUwaEQXjM.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  src: url(/webpeak-local-assets/dfa33df00d-pxiByp8kv8JHgFVrLDz8Z1xlEN2JQEk.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/webpeak-local-assets/5e596a7bf2-pxiEyp8kv8JHgFVrJJfed3FHGPc.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  src: url(/webpeak-local-assets/016d9e2b09-pxiByp8kv8JHgFVrLGT9Z1xlEN2JQEk.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  src: url(/webpeak-local-assets/4ee92e71b4-pxiByp8kv8JHgFVrLEj6Z1xlEN2JQEk.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  src: url(/webpeak-local-assets/c3df83eb8a-pxiByp8kv8JHgFVrLCz7Z1xlEN2JQEk.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 300;
+  src: url(/webpeak-local-assets/c61cfa9b59-QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32KxfXBi8Jo43ZKyHqQg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/webpeak-local-assets/363fb6a3b5-QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXBi8Jo43ZKyHqQg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url(/webpeak-local-assets/898082f699-QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K3vXBi8Jo43ZKyHqQg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url(/webpeak-local-assets/411344bbb7-QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K5fQBi8Jo43ZKyHqQg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url(/webpeak-local-assets/57f2666749-QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K67QBi8Jo43ZKyHqQg.ttf) format('truetype');
+}
+
+.material-icons {
+  font-family: 'Material Icons';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+}
